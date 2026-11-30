@@ -1,0 +1,14 @@
+parameter,value,unit,source
+target_population,12000000,girls aged 14 per year,PIB/MoHFW (2026): annual cohort of ~1.2 crore 14-year-old girls per Registrar General of India 2021 estimates
+vaccine_doses_per_girl,1,dose,MoHFW National HPV Vaccination Campaign (2026): single-dose quadrivalent HPV vaccine (Gardasil) schedule
+vaccine_price_per_dose,395,INR,Gavi/UNICEF procurement price US$4.5 per dose (INR 395); used in PMC12870112 (2026) cost-utility analysis
+administration_cost_per_dose,235,INR,Derived from PMC12870112 (2026): total immunization cost per girl INR 630 minus vaccine price INR 395 (single dose)
+programme_overhead_per_girl,0,INR,Included within administration cost per dose (PMC12870112 2026)
+uptake_year1,0.60,proportion,Scenario assumption - ramp-up year (campaign reached 87% within 9 months; PIB 2026)
+uptake_year2,0.75,proportion,Scenario assumption - interim ramp-up
+uptake_year3,0.87,proportion,PIB/MoHFW (2026): 87% cumulative coverage achieved in first campaign year
+uptake_year4,0.87,proportion,PIB/MoHFW (2026): sustained coverage assumption
+uptake_year5,0.87,proportion,PIB/MoHFW (2026): sustained coverage assumption
+dose_completion_rate,1.00,proportion,Single-dose schedule - no completion attrition (MoHFW 2026)
+disease_cost_averted_per_girl,420,INR,Derived: lifetime cervical cancer risk ~1% x ~70% preventable by HPV 16/18 vaccination x treatment cost per case ~INR 60000 (health-system INR 19494-41388 + OOPE INR 27886-46382; PMC7779435); undiscounted
+time_horizon,5,years,ISPOR BIA convention (Sullivan et al. 2014)
