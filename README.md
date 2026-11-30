@@ -33,7 +33,7 @@ programme over a 5-year time horizon?
 
 ### Annual net budget impact (base case)
 annual budget impact.png):
-![Bar chart of annual net budget impact](<annual budget impact.png>)
+![Bar chart of annual net budget impact](annual_budget_impact.png)
 
 In the base case, the programme costs about INR 210 per girl vaccinated,
 with a net budget impact rising from INR 151 crore (Year 1) to INR 219
