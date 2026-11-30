@@ -32,14 +32,14 @@ programme over a 5-year time horizon?
 ## Results
 
 ### Annual net budget impact (base case)
-![Bar chart of annual net budget impact of HPV vaccination over a 5-year horizon, rising from about 151 to 219 crore INR](figures/annual_budget_impact.png)
+![Bar chart of annual net budget impact](<annual budget impact.png>)
 
 In the base case, the programme costs about INR 210 per girl vaccinated,
 with a net budget impact rising from INR 151 crore (Year 1) to INR 219
 crore (Year 5) as uptake reaches the observed 87% campaign coverage.
 
 ### Sensitivity analysis (tornado chart)
-![Tornado chart showing one-way sensitivity of Year-5 net budget impact to vaccine price, uptake, administration cost, and disease-cost offset](figures/sensitivity_tornado.png)
+![Sensitivity Tornado Chart](sensitivity_tornado.png)
 
 Vaccine price is the dominant driver of budget impact: at the UNICEF low
 price of INR 240 per dose the Year-5 net impact falls to about INR 57
